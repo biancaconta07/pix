@@ -1,0 +1,21 @@
+{
+  "name": "pix-payment-page",
+  "version": "1.0.0",
+  "description": "Página de pagamento Pix moderna e responsiva",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "pix",
+    "pagamento",
+    "qr-code",
+    "brasil"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+} 
